@@ -8,4 +8,5 @@ build/
 /coverage
 .DS_Store
 .gg/*
+!.gg/gg_rc
 !.gg/gg.json
