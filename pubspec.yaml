@@ -5,7 +5,7 @@ repository: https://github.com/inlavigo/gg_music_xml_player
 publish_to: none
 
 environment:
-  sdk: ">=3.12.2 <4.0.0"
+  sdk: ">=3.14.0 <4.0.0"
 dependencies:
   collection: ^1.19.1
   fake_async: ^1.3.3
@@ -22,6 +22,11 @@ dependencies:
       ref: 1bc1f2d8334f0ab2d5bdd7189f2d577c7de3b3a3
 
 dev_dependencies:
+  dna_audanika_private:
+    git:
+      url: git@github.com:audanika-private/dna_audanika_private.git
+      tag_pattern: "{{version}}"
+    version: ^0.4.1
   args: ^2.7.0
   gg_capture_print: ^1.0.9
   lints: ^6.1.0
